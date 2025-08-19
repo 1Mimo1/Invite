@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*,::before,::after
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root
+{
+    --backc: rgb(131, 85, 204);
+    --fontc: rgb(255, 255, 255);
+}
+html
+{
+    background-image:linear-gradient(to top, pink, purple, black);
+    background-repeat: no-repeat;
+    height: 100%;
+}
+body
+{
+    font-family: "Edu NSW ACT Cursive";
+    display: flex;
+    justify-content: center;
+}
+.Invitacion
+{
+    margin-top: 100px;
+    background-color: var(--backc);
+    height: 450px;
+    width: 500px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 5px solid purple;
+}
+img
+{
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border: 5px dotted purple;
+    border-radius: 5px;
+}
+h1{
+    margin-left: 20px;
+    width: 80%;
+    color: var(--fontc);
+}
+h4
+{
+    display: flex;
+    justify-content: center;
+    width:50%;
+    color: var(--fontc);
+}
+p
+{
+        width: 75%;
+    color: var(--fontc);
+}
